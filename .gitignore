@@ -1,0 +1,21 @@
+# Visual Studio / .NET
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Git metadata backups
+.git_backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
