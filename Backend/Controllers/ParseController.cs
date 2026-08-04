@@ -11,15 +11,13 @@ public class ContentParserController : ControllerBase
 {
     private readonly ParserFactory _parserFactory;
 
-    // Kontener IoC automatycznie wstrzykuje tutaj naszą fabrykę
     public ContentParserController(ParserFactory parserFactory)
     {
         _parserFactory = parserFactory;
     }
 
-    // Nadpisujemy trasę metody POST, aby dokładnie odpowiadała wymaganiom zadania
     [HttpPost("/api/v1/parse-content")]
-    [Consumes("application/json")] // Wymusza nagłówek Content-Type: application/json
+    [Consumes("application/json")]
     public IActionResult ParseContent([FromBody] ParseRequest request)
     {
         if (request == null || string.IsNullOrWhiteSpace(request.Content))
@@ -34,7 +32,6 @@ public class ContentParserController : ControllerBase
 
         try
         {
-            // Dekodowanie danych z Base64 do czystego tekstu string
             string decodedContent;
             try
             {

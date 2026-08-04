@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 Console.WriteLine("=== URUCHAMIANIE KLIENTA INTERNAL_JSON ===");
 
-// Przygotowanie danych wejściowych w formacie JSON: nazwisko
+// Dane wejściowe
 string rawJson = """
 [
   {

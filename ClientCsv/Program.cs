@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 Console.WriteLine("=== URUCHAMIANIE KLIENTA CSV ===");
 
-// Przygotowanie danych wejściowych: nazwisko
+// dane wejściowe
 string rawCsv = "LastName\nKowalski\nNowak";
 
 byte[] bytes = Encoding.UTF8.GetBytes(rawCsv);
